@@ -12,9 +12,6 @@
         "actions": [
             {
                 "action": "composer format:code-style"
-            },
-            {
-                "action": "npm run format"
             }
         ]
     },
