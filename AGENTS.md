@@ -58,6 +58,19 @@ This project has domain-specific skills available. You MUST activate the relevan
 
 - Be concise in your explanations - focus on what's important rather than explaining obvious details.
 
+## Git Commits
+
+- Always use a single-line commit message. No body, no footer.
+- Never add `Co-Authored-By` or any trailer lines.
+- Always follow the Conventional Commits standard: `type: description`.
+- Common types: `feat`, `fix`, `chore`, `refactor`, `docs`, `test`, `style`, `perf`, `ci`.
+- Examples:
+  - `feat: add social login via Google`
+  - `fix: return 404 when user not found`
+  - `chore: update laravel/framework to v12.54`
+  - `refactor: simplify password reset flow`
+  - `test: add edge cases for overdue invoices`
+
 === boost rules ===
 
 # Laravel Boost
